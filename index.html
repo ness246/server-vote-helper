@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+	<meta charset="UTF-8">
+	<meta name="viewport" content="width=device-width, initial-scale=1.0">
+	<title>Hytale Vote Helper</title>
+	<link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+	<div class="app">
+		<h1>🗳️ Hytale Vote Helper</h1>
+		<p class="subtitle">Safe & manual voting assistant</p>
+
+		<div class="card">
+			<label>Nickname</label>
+			<input id="nickname" placeholder="Enter your in-game nickname">
+
+			<label>Server</label>
+			<select id="serverSelect"></select>
+
+			<button id="startVote">Start Voting</button>
+		</div>
+
+		<div id="voteList" class="hidden"></div>
+	</div>
+
+	<!-- WHY MODAL (başlangıçta gizli) -->
+	<div id="whyModal" class="modal hidden">
+		<div class="modal-content">
+			<h3>Why we don’t auto-fill nicknames</h3>
+			<p id="whyText"></p>
+			<button id="closeWhy">Got it</button>
+		</div>
+	</div>
+
+	<!-- Floating button -->
+	<button id="whyBtn" class="why-btn">Why we don’t auto-fill</button>
+
+	<!-- Toast -->
+	<div id="toast" class="toast hidden">📋 Nickname copied</div>
+
+	<script src="app.js"></script>
+</body>
+</html>
